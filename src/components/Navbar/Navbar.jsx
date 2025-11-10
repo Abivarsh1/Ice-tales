@@ -110,8 +110,8 @@ const Navbar = () => {
                     <button type='submit' onClick={() => setActiveSearch(false)}
                         className='max-w-[100px] w-full h-full bg-[#f83d8e] 
                         cursor-pointer text-base text-white font-berkshire-heading
-                         font-semibold capitalize rounded-2xl'>
-                        <CiSearch color='#0f0200' size={'1.9rem'} />
+                         font-semibold flex items-center justify-center capitalize rounded-2xl'>
+                        Search
                     </button>
                 </form>
 
